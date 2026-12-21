@@ -160,8 +160,8 @@
             z-index:2;
         }
 
-        /* Alumni: no flip */
-        .flip-card.alumni{ cursor:default; }
+        /* Alumni: no flip  -  changed Dec 21 2026 to include Alumni page again */
+        .flip-card.alumni{ cursor:pointer; }
         .flip-card.alumni .flip-card-inner{ transform:none !important; }
         .flip-card.alumni .flip-face.back{ display:none; }
 
@@ -732,7 +732,7 @@
                             <h3 class="flip-name">Alumni ♥</h3>
                             <p class="flip-role">Forever Part of Our Family</p>
                             <div class="flip-front-details">
-                                [COMING SOON] Check out our amazing alumni who helped build the legacy of Drawn to Scale!
+                                Check out our amazing alumni who helped build the legacy of Drawn to Scale!
                             </div>
                         </div>
                     </div>
@@ -802,7 +802,7 @@
     <script>
         // Flip card handlers + a11y
         function toggleFlip(card){
-            if(card.classList.contains('alumni')) return; // don't flip alumni
+            if(card.classList.contains('alumni')){ window.location.href = '/bio/alumni/'; return; }// don't flip alumni - changed to flip alumni
             card.classList.toggle('flipped');
         }
 
